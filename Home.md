@@ -21,9 +21,7 @@ The function needs an input pit-filled DTM, a parameter indicating the cell size
 
 # USAGE
 
-In both functions 
-
-
+Both functions can be modified and tuned based on the user's needs. As provided, the functions the two functions work in the same way that is to say they accept at the beginning of the script the path to the input files and after the function definition, at the end of the file, the function itself is called with the input/output files and parameters set at the beginning. This way it can be used for a single run, but it can be also called in a loop (or thread) to run in batch mode or integrated into an existing workflow.
 
 
 # **References**
