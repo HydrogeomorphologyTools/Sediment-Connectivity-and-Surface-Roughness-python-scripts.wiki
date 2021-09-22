@@ -2,11 +2,15 @@ Welcome to the **Sediment-Connectivity-and-Surface-Roughness-python-scripts** wi
 
 **Authors:** Stefano Crema, Alessandro Sarretta, Giorgia Macchi and Marco Cavalli - CNR IRPI 2021
 
+***
+
 # DEPENDANCIES
 
 In order to run, the provided functions **need to have TauDEM installed**, you can download and install the latest complete windows installer from [https://hydrology.usu.edu/taudem/taudem5/downloads.html](https://hydrology.usu.edu/taudem/taudem5/downloads.html)
 
 For Linux users, TauDEM is provided also as C++ source code and a compilation can be tried (with some manual tuning) bearing in mind that it makes use of MPI, for windows users the complete windows installer will take care of installing the dependencies (GDAL, MPI/HPCPack, Visual Studio libraries).
+
+***
 
 # DESCRIPTION
 
@@ -19,12 +23,16 @@ Roughness is derived with a robust approach by first detrending the original sur
 2. * _**SedInConnect_target.py**_ calculates the index of sediment connectivity as described in Cavalli et al., (2013) and Crema and Cavalli, (2018).
 The function needs an input pit-filled DTM, a parameter indicating the cell size, an input weighting factor (that can be derived with the _cavalli_roughness_ function), and a target shapefile that we encourage to be polygonal (if it's a line or polyline we strongly encourage to make a 1-cell buffer of it and use such a polygon as target shapefile so as to force all drainage lines intersecting the desired target). The function provides as output the index of connectivity in respect to the desired target. It also clips automatically the extent to the basin draining into the target only.
 
+***
+
 # USAGE
 
 Both functions can be modified and tuned based on the user's needs. As provided, the two functions work in the same way that is to say they accept at the beginning of the script the path to the input files and parameters.
-After the function definition, at the end of the file, the function itself is called with the input/output files and parameters set at the beginning and produces the desired outcomes.
+After the function definition, at the end of the file, the function itself is called with the input/output files and parameters set at the beginning and produces the desired outcomes. \n
 This way it can be used for a single run, but it can be also called in a loop (or thread) to run in batch mode or integrated into an existing workflow.
 
+
+***
 
 # **References**
 
