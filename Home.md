@@ -49,3 +49,7 @@ This way it can be used for a single run, but it can be also called in a loop (o
 * Crema, S., Cavalli, M., 2018. SedInConnect: a stand-alone, free and open source tool for the assessment of sediment connectivity. Comput. Geosci. 111, 39–45. https://doi.org/10.1016/j.cageo.2017.10.009
 * Crema, S., Llena, M., Calsamiglia, A., Estrany, J., Marchi, L., Vericat, D., Cavalli, M., 2020. Can inpainting improve digital terrain analysis? Comparing techniques for void filling, surface reconstruction and geomorphometric analyses. Earth Surf. Process. Landf. 45, 736–755. https://doi.org/10.1002/esp.4739
 
+***
+# FUNDING
+This software has been developed and funded in the framework of the INTERREG V-A Italiy-Austria 2014-2020 ITAT3032 SedInOut Project
+***
